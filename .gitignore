@@ -1,0 +1,9 @@
+.DS_Store
+._*
+*.dmg
+*.app/
+*.zip
+__pycache__/
+.venv/
+build/
+dist/

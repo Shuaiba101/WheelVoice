@@ -1,0 +1,4 @@
+interface:
+  display_name: "滚轮语音"
+  short_description: "在 Mac 上安装和排查滚轮语音，单按鼠标中键启停微信输入法语音输入"
+  default_prompt: "请用 $wheel-voice 在我的 Mac 上安装滚轮语音，让我按一下鼠标中键就能开始微信语音输入，再按一下结束。"
